@@ -143,6 +143,7 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+.chess-venv/
 
 # Spyder project settings
 .spyderproject
